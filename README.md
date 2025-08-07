@@ -157,3 +157,30 @@ Join the conversation and help the community.
 [stackoverflow]: https://stackoverflow.com/questions/tagged/angular
 [youtube]: https://youtube.com/angular
 [meetup]: https://www.meetup.com/find/?keywords=angular"
+
+# Изометрическая игра (мультиплеер)
+
+Минимальный пример изометрической игры с мультиплеером на JavaScript (Canvas + Socket.IO + Express).
+
+## Запуск
+
+1. Установите зависимости:
+
+```bash
+npm install
+```
+
+2. Запустите сервер:
+
+```bash
+npm start
+```
+
+3. Откройте в браузере `http://localhost:3000`.
+
+Откройте страницу в нескольких вкладках/браузерах, чтобы увидеть несколько игроков. Управление: WASD или стрелки.
+
+## Стек
+- Express: раздача статики
+- Socket.IO: простая сетка
+- HTML5 Canvas: рендер изометрического поля
